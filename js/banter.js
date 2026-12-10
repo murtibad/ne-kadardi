@@ -194,7 +194,7 @@ export const PRODUCT_POOLS = {
     'Sınav çıkışı herkes "kolaydı" der, kimse inanmaz.',
   ],
   sterlin: [
-    'Dolarla euro kavga ederken köşede çayını içen kur.',
+    'Sterlin deyince annem hâlâ "İngiliz lirası" der.',
     'Cebine girince insan kendini lord gibi hisseder.',
     'Londra\'dan dönen kuzen bozukluklarını hediye diye verir.',
     'Kraliçeli parayı görünce dedem "bu kim?" diye sordu.',
@@ -237,7 +237,7 @@ export const PRODUCT_POOLS = {
   ],
   'youtube-premium': [
     'Videonun en heyecanlı yerinde reklam çıkmaz artık.',
-    'Yemekte dizi açan baba için huzur garantisi.',
+    'Babam reklam çıkınca kumandayı arardı, artık aramıyor.',
     'Ekran kapansa da türkü çalmaya devam eder, oh be.',
     'Reklamı atla tuşunu aramaktan parmak yoruldu yahu.',
   ],
@@ -260,7 +260,7 @@ export const PRODUCT_POOLS = {
     'Ekranına bakınca araba mı tablet mi karar veremedik.',
   ],
   'fiat-egea-easy': [
-    'Taksiden filoya, her sokakta en az bir tane vardır.',
+    'Galerici "en çok satan bu abi" dedi, babam hemen ikna oldu.',
     'Bagajına memleket erzağını sığdıran emektar.',
     'Sanayideki usta parçasını gözü kapalı bulur.',
     'Bayramda köye giderken bagaj, yolcudan önce dolar.',
@@ -280,7 +280,7 @@ export const PRODUCT_POOLS = {
   fitre: [
     'Annemin bayram arifesinde ilk sorusu: "Fitreyi verdin mi?"',
     'Ver gitsin evladım, Allah bereketini katar, derdi dedem.',
-    'Kimin elinden çıktığı bilinmez, bir sofraya sevinç olur.',
+    'Dedem fitreyi verince "hadi şimdi bayram olsun" derdi.',
     'Bayramdan önce verilince insanın içi bir rahatlar valla.',
   ],
   'bedelli-askerlik': [
@@ -303,7 +303,7 @@ export const PRODUCT_POOLS = {
   ],
   'kurban-vekalet-bedeli': [
     'Bayram sabahı gelen "kurbanınız kesildi" mesajı içimizi ısıtır.',
-    'Bizim payımız da uzaktaki bir sofraya sıcak bir aş olur.',
+    'Kurban pazarına gitmedik, dayım yine de pazarlık etmek istedi.',
     'Babaannem "Allah kabul etsin" demeden kahvaltıya oturmazdı.',
     'Vekâleti verdin, gönlün rahat; bayramlaşmaya geçelim.',
   ],
@@ -470,10 +470,10 @@ export const PRODUCT_POOLS = {
     'Bakkalın veresiye defteri yine mahallenin dertleşme yeri.',
   ],
   'kyk-yurt-ucreti': [
-    'Oda küçük, ranza dar ama hayaller kocaman.',
+    'Ranzanın üstünü kapan, dönem boyunca kral gibi yaşar.',
     'Çamaşır makinesi sırası sınav sırasından uzun.',
     'Annemin yaptığı börek yurda gelince koridor kalabalıklaşır.',
-    'Ev özlemi her akşam su ısıtıcısında demlenen çayla geçer.',
+    'Annem her aramada "yemek yiyor musun?" diye sorar.',
   ],
   'emekli-bayram-ikramiyesi': [
     'Bayram harçlığını bu sefer dede değil devlet verdi.',
@@ -497,30 +497,30 @@ export const PRODUCT_POOLS = {
     'Sınav sabahı annenin hazırladığı kahvaltı boğazdan geçmez.',
     'Kurşun kalem yedekli, silgi yedekli, kalp çarpıyor.',
     'Komşu teyze ilk sorar: "Hangi bölümü kazandı bizimki?"',
-    'Bir ailenin bütün heyecanı tek optik formda.',
+    'Sınav çıkışı babam kapıda, elinde su şişesiyle bekler.',
   ],
   'kpss-lisans': [
-    'Memuriyet hayali bir optik formla başlar.',
+    'Annem "memur ol, başın rahat etsin" der durur.',
     'Kütüphane masası ikinci ev, çay ocağı da mutfak olur.',
     'Genel kültür sorusu geldi mi, genel moral bozulur.',
     'Atanma haberi gelince bütün mahalle duyar, lokum dağıtılır.',
   ],
   'kpss-onlisans': [
     'Teyzem her bayram sorar: "Atandın mı yavrum?"',
-    'Test kitapları raftan taşar, umut eksilmez.',
+    'Test kitabı alınır, ilk on sayfadan sonrası bembeyaz kalır.',
     'Paragraf soruları çay demlemekten uzun sürer.',
     'Sınav yeri uzak çıktıysa sabah ilk minibüse yetişeceksin.',
   ],
   ales: [
     'Sayısal mantık soruları bizi bizden aldı, hocam.',
-    'Akademisyenlik hayali basit bir problemle başlar.',
+    'Havuzu dolduran musluk soruları yine karşımızda, hocam.',
     'Sözelde paragraf, sayısalda saç baş.',
-    '"Bir ALES daha mı?" dedirten tanıdık sınav.',
+    'Puan geldi, annem "bu iyi mi kötü mü?" diye sordu.',
   ],
   msu: [
     'Kısa saç, düzgün yaka, yedek kalem; hazırız komutanım.',
-    'Disiplin daha sınav salonunda başlar.',
-    'Ailenin gururu olacak çocuk önce optik doldurur.',
+    'Saçı kısacık kestirdi, sınav sabahı aynaya selam verdi.',
+    'Annem şimdiden "üniformayla fotoğraf çektiririz" diyor.',
     'Dede "bizim oğlan subay olacak" diye kahvede herkese anlattı.',
   ],
 };

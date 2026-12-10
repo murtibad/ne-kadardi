@@ -368,7 +368,7 @@ function nextQuestion(productId = null, date = null, { excludeDate = null, exclu
       // Unrolls like a register slip.
       motion(slip, [{ clipPath: 'inset(0 0 100% 0)', opacity: 0 }, { clipPath: 'inset(0 0 0 0)', opacity: 1 }], 220, 'ease-out');
       // Say the price of the second hint too, or it looks free after the first one's "%20".
-      if (everyday && rates) hintBtn.textContent = 'Bir ipucu daha: dolar ve asgari ücret (toplam %40 düşer)';
+      if (everyday && rates) hintBtn.textContent = 'Bir ipucu daha: dolar ve asgari ücret (puanın toplam %40 düşer)';
       else hintBtn.hidden = true;
     } else {
       slip.insertAdjacentHTML('beforeend', rateRows());
