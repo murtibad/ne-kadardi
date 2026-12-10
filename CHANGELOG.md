@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.163.10] - 2026-12-10
+### Changed
+- Güncel dolar, euro ve sterlin kuru 9 Aralık 2026 TCMB değerine, bitcoin aynı günün kapanışına güncellendi.
+
 ## [0.163.9] - 2026-11-26
 ### Fixed
 - Gece yarısından önce başlayan Günün Fişi ertesi gün 'Bugün 2/5' yerine 'Dünkü fişin: 2/5 soru' diyor; bitince 'Yeni fiş 12 saat sonra' yerine 'Bugünün fişi hazır'; inceleme penceresi bir dakika sonra kendiliğinden kapanmıyor.

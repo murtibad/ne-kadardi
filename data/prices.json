@@ -451,14 +451,14 @@
         "credit": "Original illustration, CC0"
       },
       "current": {
-        "date": "2026-11-17",
-        "price": 50.4199,
+        "date": "2026-12-09",
+        "price": 51.0695,
         "status": "verified",
         "note": "TCMB döviz satış, o günkü gösterge kuru",
         "source": {
-          "title": "TCMB Gösterge Niteliğindeki Döviz Kurları, 17.11.2026",
-          "url": "https://www.tcmb.gov.tr/kurlar/202611/17112026.xml",
-          "accessed": "2026-11-18",
+          "title": "TCMB Gösterge Niteliğindeki Döviz Kurları, 09.12.2026",
+          "url": "https://www.tcmb.gov.tr/kurlar/202612/09122026.xml",
+          "accessed": "2026-12-10",
           "kind": "official"
         }
       },
@@ -3126,14 +3126,14 @@
         "credit": "Original illustration, CC0"
       },
       "current": {
-        "date": "2026-11-17",
-        "price": 55.4446,
+        "date": "2026-12-09",
+        "price": 55.4861,
         "status": "verified",
         "note": "TCMB döviz satış, o günkü gösterge kuru",
         "source": {
-          "title": "TCMB Gösterge Niteliğindeki Döviz Kurları, 17.11.2026",
-          "url": "https://www.tcmb.gov.tr/kurlar/202611/17112026.xml",
-          "accessed": "2026-11-18",
+          "title": "TCMB Gösterge Niteliğindeki Döviz Kurları, 09.12.2026",
+          "url": "https://www.tcmb.gov.tr/kurlar/202612/09122026.xml",
+          "accessed": "2026-12-10",
           "kind": "official"
         }
       },
@@ -3560,14 +3560,14 @@
         "credit": "Original illustration, CC0"
       },
       "current": {
-        "date": "2026-11-17",
-        "price": 66.6214,
+        "date": "2026-12-09",
+        "price": 66.6203,
         "status": "verified",
         "note": "TCMB döviz satış, o günkü gösterge kuru",
         "source": {
-          "title": "TCMB Gösterge Niteliğindeki Döviz Kurları, 17.11.2026",
-          "url": "https://www.tcmb.gov.tr/kurlar/202611/17112026.xml",
-          "accessed": "2026-11-18",
+          "title": "TCMB Gösterge Niteliğindeki Döviz Kurları, 09.12.2026",
+          "url": "https://www.tcmb.gov.tr/kurlar/202612/09122026.xml",
+          "accessed": "2026-12-10",
           "kind": "official"
         }
       },
@@ -4862,14 +4862,14 @@
         "credit": "Original illustration, CC0"
       },
       "current": {
-        "date": "2026-11-17",
-        "price": 3271104,
+        "date": "2026-12-09",
+        "price": 2575461,
         "status": "verified",
-        "note": "Türetilmiş değer (borsa fiyatı, alım-satım komisyonu hariç): Bitstamp borsasında 1 BTC'nin 17.11.2026 günlük kapanışı 64.877,24 $ (UTC gün sonu) × TCMB döviz satış kuru 50,4199 TL (17.11.2026) = 3271103.95 TL, tam liraya yuvarlandı. Kur kaynağı: https://www.tcmb.gov.tr/kurlar/202611/17112026.xml",
+        "note": "Türetilmiş değer (borsa fiyatı, alım-satım komisyonu hariç): Bitstamp borsasında 1 BTC'nin 09.12.2026 günlük kapanışı 50.430,51 $ (UTC gün sonu) × TCMB döviz satış kuru 51,0695 TL (09.12.2026) = 2575460.93 TL, tam liraya yuvarlandı. Kur kaynağı: https://www.tcmb.gov.tr/kurlar/202612/09122026.xml",
         "source": {
-          "title": "Bitstamp BTC/USD günlük kapanış ve TCMB dolar kuru, 17.11.2026",
-          "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=1&start=1794873600",
-          "accessed": "2026-11-18",
+          "title": "Bitstamp BTC/USD günlük kapanış ve TCMB dolar kuru, 09.12.2026",
+          "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=1&start=1796774400",
+          "accessed": "2026-12-10",
           "kind": "derived"
         }
       },
@@ -14793,7 +14793,7 @@
         },
         {
           "date": "2014-01",
-          "price": 12.0,
+          "price": 12,
           "status": "verified",
           "note": "Vergi kesilmeden işverenin çalışana yemek için verebileceği günlük en yüksek tutar, KDV hariç (Gelir Vergisi Kanunu 23/8). Oyunda KDV hariç tutar kullanılır; yemek kartı fişlerinde dolaşan KDV dahil tutar (2025: 264, 2026: 330 TL) değildir. Kaynaktan alıntı: \"2014 12,00 TL 285 Seri No.lu Genel Tebliği\". İkinci kaynak: https://multinet.com.tr/gunluk-yemek-bedeli-istisnasi (\"2014 Yemek İstisnası Tutarı 12,00 TL\").",
           "source": {
@@ -14817,7 +14817,7 @@
         },
         {
           "date": "2018-01",
-          "price": 16.0,
+          "price": 16,
           "status": "verified",
           "note": "Vergi kesilmeden işverenin çalışana yemek için verebileceği günlük en yüksek tutar, KDV hariç (Gelir Vergisi Kanunu 23/8). Oyunda KDV hariç tutar kullanılır; yemek kartı fişlerinde dolaşan KDV dahil tutar (2025: 264, 2026: 330 TL) değildir. Kaynaktan alıntı: \"2018 16,00 TL 302 Seri No.lu Genel Tebliği\". İkinci kaynak: https://multinet.com.tr/gunluk-yemek-bedeli-istisnasi (\"2018 Yemek İstisnası Tutarı 16,00 TL\").",
           "source": {
@@ -14829,7 +14829,7 @@
         },
         {
           "date": "2020-01",
-          "price": 23.0,
+          "price": 23,
           "status": "verified",
           "note": "Vergi kesilmeden işverenin çalışana yemek için verebileceği günlük en yüksek tutar, KDV hariç (Gelir Vergisi Kanunu 23/8). Oyunda KDV hariç tutar kullanılır; yemek kartı fişlerinde dolaşan KDV dahil tutar (2025: 264, 2026: 330 TL) değildir. Kaynaktan alıntı: \"2020 23,00 TL 310 Seri No.lu Genel Tebliği\". İkinci kaynak: https://multinet.com.tr/gunluk-yemek-bedeli-istisnasi (\"2020 Yemek İstisnası Tutarı 23,00 TL\").",
           "source": {
