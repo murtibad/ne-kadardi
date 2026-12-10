@@ -451,14 +451,14 @@
         "credit": "Original illustration, CC0"
       },
       "current": {
-        "date": "2026-11-17",
-        "price": 50.4199,
+        "date": "2026-12-09",
+        "price": 51.0695,
         "status": "verified",
         "note": "TCMB döviz satış, o günkü gösterge kuru",
         "source": {
-          "title": "TCMB Gösterge Niteliğindeki Döviz Kurları, 17.11.2026",
-          "url": "https://www.tcmb.gov.tr/kurlar/202611/17112026.xml",
-          "accessed": "2026-11-18",
+          "title": "TCMB Gösterge Niteliğindeki Döviz Kurları, 09.12.2026",
+          "url": "https://www.tcmb.gov.tr/kurlar/202612/09122026.xml",
+          "accessed": "2026-12-10",
           "kind": "official"
         }
       },
@@ -2082,10 +2082,11 @@
         "date": "2026-07",
         "price": 325,
         "status": "verified",
+        "note": "Economist Big Mac Index, Temmuz 2026 gözlemi (CSV satırı 2026-07-01). Bir önceki gözlemden farklı değerler alındı.",
         "source": {
           "title": "The Economist Big Mac Index",
           "url": "https://github.com/TheEconomist/big-mac-data/blob/master/output-data/big-mac-full-index.csv",
-          "accessed": "2026-10-03",
+          "accessed": "2026-12-10",
           "kind": "dataset"
         }
       },
@@ -2373,6 +2374,18 @@
             "title": "The Economist Big Mac Index",
             "url": "https://github.com/TheEconomist/big-mac-data/blob/master/output-data/big-mac-full-index.csv",
             "accessed": "2026-10-04",
+            "kind": "dataset"
+          }
+        },
+        {
+          "date": "2026-07",
+          "price": 325,
+          "status": "verified",
+          "note": "Economist Big Mac Index, Temmuz 2026 gözlemi (CSV satırı 2026-07-01). Bir önceki gözlemden farklı değerler alındı.",
+          "source": {
+            "title": "The Economist Big Mac Index",
+            "url": "https://github.com/TheEconomist/big-mac-data/blob/master/output-data/big-mac-full-index.csv",
+            "accessed": "2026-12-10",
             "kind": "dataset"
           }
         }
@@ -2857,7 +2870,7 @@
         "source": {
           "title": "AA, İBB Halk Ekmek'e yüzde 25 zam yaptı (04.05.2026)",
           "url": "https://www.aa.com.tr/tr/ekonomi/ibb-halk-ekmeke-yuzde-25-zam-yapti/3926757",
-          "accessed": "2026-10-04",
+          "accessed": "2026-12-10",
           "kind": "news"
         }
       },
@@ -2943,6 +2956,18 @@
             "title": "AA, İBB Halk Ekmek'e yüzde 60 zam yaptı (20.06.2024)",
             "url": "https://www.aa.com.tr/tr/gundem/ibb-halk-ekmeke-yuzde-60-zam-yapti/3254208",
             "accessed": "2026-10-04",
+            "kind": "news"
+          }
+        },
+        {
+          "date": "2026-05",
+          "price": 12.5,
+          "status": "verified",
+          "note": "İBB Halk Ekmek A.Ş. büfelerinde normal ekmek. 04.05.2026'da 10 TL'den 12,5 TL'ye çıktı (\"normal ve kepek ekmeğin fiyatı 10 liradan 12,5 liraya çıkartıldı\"). Doğrulama: Yeni Birlik Gazetesi (04.05.2026) https://www.gazetebirlik.com/ekonomi/istanbulda-halk-ekmek-fiyatlarina-yuzde-25-zam-yapildi/987275 (\"250 gramlık normal ve kepekli ekmeğin fiyatı 12,5 liraya çıktı\").",
+          "source": {
+            "title": "AA, İBB Halk Ekmek'e yüzde 25 zam yaptı (04.05.2026)",
+            "url": "https://www.aa.com.tr/tr/ekonomi/ibb-halk-ekmeke-yuzde-25-zam-yapti/3926757",
+            "accessed": "2026-12-10",
             "kind": "news"
           }
         }
@@ -3126,14 +3151,14 @@
         "credit": "Original illustration, CC0"
       },
       "current": {
-        "date": "2026-11-17",
-        "price": 55.4446,
+        "date": "2026-12-09",
+        "price": 55.4861,
         "status": "verified",
         "note": "TCMB döviz satış, o günkü gösterge kuru",
         "source": {
-          "title": "TCMB Gösterge Niteliğindeki Döviz Kurları, 17.11.2026",
-          "url": "https://www.tcmb.gov.tr/kurlar/202611/17112026.xml",
-          "accessed": "2026-11-18",
+          "title": "TCMB Gösterge Niteliğindeki Döviz Kurları, 09.12.2026",
+          "url": "https://www.tcmb.gov.tr/kurlar/202612/09122026.xml",
+          "accessed": "2026-12-10",
           "kind": "official"
         }
       },
@@ -3560,14 +3585,14 @@
         "credit": "Original illustration, CC0"
       },
       "current": {
-        "date": "2026-11-17",
-        "price": 66.6214,
+        "date": "2026-12-09",
+        "price": 66.6203,
         "status": "verified",
         "note": "TCMB döviz satış, o günkü gösterge kuru",
         "source": {
-          "title": "TCMB Gösterge Niteliğindeki Döviz Kurları, 17.11.2026",
-          "url": "https://www.tcmb.gov.tr/kurlar/202611/17112026.xml",
-          "accessed": "2026-11-18",
+          "title": "TCMB Gösterge Niteliğindeki Döviz Kurları, 09.12.2026",
+          "url": "https://www.tcmb.gov.tr/kurlar/202612/09122026.xml",
+          "accessed": "2026-12-10",
           "kind": "official"
         }
       },
@@ -4862,14 +4887,14 @@
         "credit": "Original illustration, CC0"
       },
       "current": {
-        "date": "2026-11-17",
-        "price": 3271104,
+        "date": "2026-12-09",
+        "price": 2575461,
         "status": "verified",
-        "note": "Türetilmiş değer (borsa fiyatı, alım-satım komisyonu hariç): Bitstamp borsasında 1 BTC'nin 17.11.2026 günlük kapanışı 64.877,24 $ (UTC gün sonu) × TCMB döviz satış kuru 50,4199 TL (17.11.2026) = 3271103.95 TL, tam liraya yuvarlandı. Kur kaynağı: https://www.tcmb.gov.tr/kurlar/202611/17112026.xml",
+        "note": "Türetilmiş değer (borsa fiyatı, alım-satım komisyonu hariç): Bitstamp borsasında 1 BTC'nin 09.12.2026 günlük kapanışı 50.430,51 $ (UTC gün sonu) × TCMB döviz satış kuru 51,0695 TL (09.12.2026) = 2575460.93 TL, tam liraya yuvarlandı. Kur kaynağı: https://www.tcmb.gov.tr/kurlar/202612/09122026.xml",
         "source": {
-          "title": "Bitstamp BTC/USD günlük kapanış ve TCMB dolar kuru, 17.11.2026",
-          "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=1&start=1794873600",
-          "accessed": "2026-11-18",
+          "title": "Bitstamp BTC/USD günlük kapanış ve TCMB dolar kuru, 09.12.2026",
+          "url": "https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=1&start=1796774400",
+          "accessed": "2026-12-10",
           "kind": "derived"
         }
       },
@@ -9484,14 +9509,14 @@
         "credit": "Original illustration, CC0"
       },
       "current": {
-        "date": "2025",
-        "price": 200,
+        "date": "2026",
+        "price": 250,
         "status": "verified",
-        "note": "Yılbaşı özel çekilişi çeyrek bilet fiyatı; tarih biletlerin satıldığı yıldır (çekiliş 31 Aralık gecesi). Doğrulama: iscihaber.net https://www.iscihaber.net/gundem/milli-piyango-yilbasi-cekilisi-buyuk-ikramiye-ve-bilet-fiyatlari-ne-kadar/190735.",
+        "note": "Yılbaşı özel çekilişi çeyrek bilet fiyatı; tarih biletlerin satıldığı yıldır (çekiliş 31 Aralık gecesi). 2027 yılbaşı çekilişi, biletler 9 Kasım 2026'da satışa çıktı: \"ÇEYREK BİLET FİYATI: 250 TL\". Doğrulama: nefes.com.tr (10.11.2026) https://www.nefes.com.tr/yilbasi-milli-piyango-bilet-fiyatlari-belli-oldu-ceyrek-bilet-fiyati-bile-ucmus-163603 (\"Çeyrek bilet: 250 TL\").",
         "source": {
-          "title": "Milli Piyango yılbaşı bilet fiyatları, Habertürk (04.12.2025)",
-          "url": "https://www.haberturk.com/milli-piyango-yilbasi-bilet-fiyatlari-mpi-2026-milli-piyango-tam-yarim-ceyrek-bilet-fiyati-ne-kadar-3842811",
-          "accessed": "2026-10-16",
+          "title": "Milliyet Uzmanpara: MP 2027 yılbaşı çeyrek, yarım, tam bilet fiyatları (16.11.2026)",
+          "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/mp-2027-yilbasi-ceyrek-yarim-tam-bilet-fiyatlari-milli-piyango-yilbasi-ozel-cekilisi-ceyrek-bilet-yarim-bilet-tam-bilet-fiyati-7700535",
+          "accessed": "2026-12-10",
           "kind": "news"
         }
       },
@@ -9685,6 +9710,18 @@
             "title": "Milli Piyango yılbaşı bilet fiyatları, Habertürk (04.12.2025)",
             "url": "https://www.haberturk.com/milli-piyango-yilbasi-bilet-fiyatlari-mpi-2026-milli-piyango-tam-yarim-ceyrek-bilet-fiyati-ne-kadar-3842811",
             "accessed": "2026-10-16",
+            "kind": "news"
+          }
+        },
+        {
+          "date": "2026",
+          "price": 250,
+          "status": "verified",
+          "note": "Yılbaşı özel çekilişi çeyrek bilet fiyatı; tarih biletlerin satıldığı yıldır (çekiliş 31 Aralık gecesi). 2027 yılbaşı çekilişi, biletler 9 Kasım 2026'da satışa çıktı: \"ÇEYREK BİLET FİYATI: 250 TL\". Doğrulama: nefes.com.tr (10.11.2026) https://www.nefes.com.tr/yilbasi-milli-piyango-bilet-fiyatlari-belli-oldu-ceyrek-bilet-fiyati-bile-ucmus-163603 (\"Çeyrek bilet: 250 TL\").",
+          "source": {
+            "title": "Milliyet Uzmanpara: MP 2027 yılbaşı çeyrek, yarım, tam bilet fiyatları (16.11.2026)",
+            "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/mp-2027-yilbasi-ceyrek-yarim-tam-bilet-fiyatlari-milli-piyango-yilbasi-ozel-cekilisi-ceyrek-bilet-yarim-bilet-tam-bilet-fiyati-7700535",
+            "accessed": "2026-12-10",
             "kind": "news"
           }
         }
@@ -12385,7 +12422,7 @@
         "date": "2026-06",
         "price": 119.99,
         "status": "verified",
-        "note": "YouTube Premium bireysel aylık ücreti (Türkiye; aile ve öğrenci planı değil). Google TL fiyatını resmî bir sayfada yayımlamıyor; her değer en az iki haber sitesinde aynı. \"Bireysel abonelik 79,99 TL'den 119,99 TL'ye\" (11 Haziran 2026). Doğrulama: tamindir.com https://www.tamindir.com/haber/turkiye-youtube-premium-zam_109734/, shiftdelete.net, cumhuriyet.com.tr. Technopat 22.08.2026'da hâlâ bu fiyatı veriyor.",
+        "note": "YouTube Premium bireysel aylık ücreti (Türkiye; aile ve öğrenci planı değil). Google TL fiyatını resmî bir sayfada yayımlamıyor; her değer en az iki haber sitesinde aynı. \"Bireysel abonelik 79,99 TL'den 119,99 TL'ye\" (11 Haziran 2026). Doğrulama: tamindir.com https://www.tamindir.com/haber/turkiye-youtube-premium-zam_109734/, shiftdelete.net, cumhuriyet.com.tr. Technopat 22.08.2026'da hâlâ bu fiyatı veriyor. ShiftDelete 07.11.2026'da hâlâ \"bireysel 119,99 TL\" veriyor: https://shiftdelete.net/youtube-premium-fiyati",
         "source": {
           "title": "Technopat: YouTube Premium Türkiye fiyatları zamlandı",
           "url": "https://www.technopat.net/2026/06/11/youtube-premium-turkiye-fiyatlari-zam/",
@@ -12471,7 +12508,7 @@
         "date": "2025-10",
         "price": 69.9,
         "status": "verified",
-        "note": "Amazon Prime Türkiye aylık üyelik ücreti, yeni üyeler için o tarihten itibaren (mevcut üyelere bir fatura dönemi sonra yansır). 14 Ekim 2025'ten itibaren; Ekim 2026'ya kadar yeni bir zam haberi bulunamadı (Haziran 2026'da gelen reklamsız izleme seçeneği ayrı ücretli, dahil değil). Doğrulama: tamindir.com https://www.tamindir.com/haber/amazon-prime-fiyati-zam_100674/ (\"49,90 TL'den 69,90 TL'ye\").",
+        "note": "Amazon Prime Türkiye aylık üyelik ücreti, yeni üyeler için o tarihten itibaren (mevcut üyelere bir fatura dönemi sonra yansır). 14 Ekim 2025'ten itibaren; Aralık 2026'ya kadar yeni bir zam haberi bulunamadı (Haziran 2026'da gelen reklamsız izleme seçeneği ayrı ücretli, dahil değil). Doğrulama: tamindir.com https://www.tamindir.com/haber/amazon-prime-fiyati-zam_100674/ (\"49,90 TL'den 69,90 TL'ye\"). Milli Gazete 28.11.2026: \"aylık abonelik bedeli 69,90 TL olarak uygulanmaya devam ediyor\" https://www.milligazete.com.tr/amazon-prime-uyelik-ucreti-2026-ne-kadar-prime-video-aylik-kac-tl-ilk-ay-ucretsiz-mi",
         "source": {
           "title": "Medyascope: Amazon Prime aylık ücret 69,90 TL oldu",
           "url": "https://medyascope.tv/2025/10/14/amazon-prime-aylik-ucret-6990-tl-oldu/",
@@ -12837,11 +12874,11 @@
         "date": "2026-06",
         "price": 1909048,
         "status": "verified",
-        "note": "Togg T10X en ucuz sürüm (V1 RWD Standart Menzil) liste fiyatı, kampanyasız; 2024'ten beri Togg fiyat listesinde \"anahtar teslim\". Togg fiyat listesi (22.10.2026'da canlı): \"V1 RWD Standard Range … Turnkey Price 1.909.048 ₺\" … \"Prices are valid from 15/06/2026.\"",
+        "note": "Togg T10X en ucuz sürüm (V1 RWD Standart Menzil) liste fiyatı, kampanyasız; 2024'ten beri Togg fiyat listesinde \"anahtar teslim\". Togg fiyat listesi (10.12.2026'da canlı): \"V1 RWD Standard Range … Turnkey Price 1.909.048 ₺\" … \"Prices are valid from 15/06/2026.\"",
         "source": {
           "title": "Togg fiyat listesi",
           "url": "https://www.togg.com.tr/en/price-list",
-          "accessed": "2026-10-22",
+          "accessed": "2026-12-10",
           "kind": "official"
         }
       },
@@ -14793,7 +14830,7 @@
         },
         {
           "date": "2014-01",
-          "price": 12.0,
+          "price": 12,
           "status": "verified",
           "note": "Vergi kesilmeden işverenin çalışana yemek için verebileceği günlük en yüksek tutar, KDV hariç (Gelir Vergisi Kanunu 23/8). Oyunda KDV hariç tutar kullanılır; yemek kartı fişlerinde dolaşan KDV dahil tutar (2025: 264, 2026: 330 TL) değildir. Kaynaktan alıntı: \"2014 12,00 TL 285 Seri No.lu Genel Tebliği\". İkinci kaynak: https://multinet.com.tr/gunluk-yemek-bedeli-istisnasi (\"2014 Yemek İstisnası Tutarı 12,00 TL\").",
           "source": {
@@ -14817,7 +14854,7 @@
         },
         {
           "date": "2018-01",
-          "price": 16.0,
+          "price": 16,
           "status": "verified",
           "note": "Vergi kesilmeden işverenin çalışana yemek için verebileceği günlük en yüksek tutar, KDV hariç (Gelir Vergisi Kanunu 23/8). Oyunda KDV hariç tutar kullanılır; yemek kartı fişlerinde dolaşan KDV dahil tutar (2025: 264, 2026: 330 TL) değildir. Kaynaktan alıntı: \"2018 16,00 TL 302 Seri No.lu Genel Tebliği\". İkinci kaynak: https://multinet.com.tr/gunluk-yemek-bedeli-istisnasi (\"2018 Yemek İstisnası Tutarı 16,00 TL\").",
           "source": {
@@ -14829,7 +14866,7 @@
         },
         {
           "date": "2020-01",
-          "price": 23.0,
+          "price": 23,
           "status": "verified",
           "note": "Vergi kesilmeden işverenin çalışana yemek için verebileceği günlük en yüksek tutar, KDV hariç (Gelir Vergisi Kanunu 23/8). Oyunda KDV hariç tutar kullanılır; yemek kartı fişlerinde dolaşan KDV dahil tutar (2025: 264, 2026: 330 TL) değildir. Kaynaktan alıntı: \"2020 23,00 TL 310 Seri No.lu Genel Tebliği\". İkinci kaynak: https://multinet.com.tr/gunluk-yemek-bedeli-istisnasi (\"2020 Yemek İstisnası Tutarı 23,00 TL\").",
           "source": {
