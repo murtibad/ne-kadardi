@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.163.12] - 2026-12-10
+### Changed
+- Daha anlaşılır yazılar: arşivde "Kırmızı yazı: o tarihten bugüne değişim", "Bu üründen bir soru çöz", paylaşımda "Fişin resmi telefonunda kalsın", ikinci ipucunda "puanın toplam %40 düşer".
+- Sınav, yurt, fitre, kurban, sterlin, YouTube ve Egea için 14 kasiyer yorumu gündelik hayattan yenileriyle değişti.
+
 ## [0.163.11] - 2026-12-10
 ### Changed
 - Milli Piyango yılbaşı çeyrek bileti: 2027 yılbaşı bileti 250 TL (2026'da satışta) eklendi ve güncel fiyat oldu.
